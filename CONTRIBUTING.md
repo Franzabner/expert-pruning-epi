@@ -1,28 +1,18 @@
 # Contributing
 
-We invite the community to replicate and challenge these results.
+This repository is a public paper scaffold. Contributions should improve public-safe framing, research questions, documentation structure, or review checklists.
 
-## How to Contribute
+Do not submit:
 
-1. **Replicate the surgery** — Use the scripts in `code/surgery/` on the same or different MoE models
-2. **Measure on your hardware** — Deploy to your own platform and measure power
-3. **Calculate EPI** — Use [epi-bench](https://github.com/Franzabner/epi-bench)
-4. **Submit results** — PR to `data/community/` with your hardware description and measurements
-5. **Discuss findings** — Open a Discussion with observations, disagreements, or alternative analyses
+- model weights;
+- datasets;
+- private corpus or training corpus excerpts;
+- benchmark results or eval results without human review;
+- power traces from private systems;
+- endpoint, token, secret, or private key material;
+- client, customer, or deployment claims;
+- private agent, harness, workflow, or infrastructure details.
 
-## Data Submission Format
+Measurement, pruning, agent, harness, or result contributions require human review before they can be described as public evidence.
 
-```
-data/community/<github-username>_<hardware>/
-├── README.md              # Your setup description
-├── run_<surgery_id>.json   # EPI result per configuration
-├── power_trace_<id>.csv    # Power traces
-└── benchmark_<id>.json     # Benchmark scores
-```
-
-## Code Contributions
-
-- Surgery scripts for alternative MoE models
-- Alternative pruning strategies (not just router frequency)
-- Visualization improvements
-- Statistical analysis extensions
+License files are not changed by contribution. Any license change requires human review.

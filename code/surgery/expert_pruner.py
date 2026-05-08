@@ -1,16 +1,16 @@
 """
 expert_pruner.py — MoE expert pruning for EPI evaluation.
 
-Identifies and removes experts from Mixture-of-Experts models
-based on router frequency analysis. Pruned models are then
-quantized, deployed, and measured for EPI.
+Identifies candidate experts from Mixture-of-Experts models
+for future human-reviewed EPI measurement scaffolds. This file
+does not publish a pruning workflow, deployment, model, or result.
 
 Dependencies:
     - mergekit
     - safetensors
     - transformers
 
-Status: Skeleton — will be completed when DGX Spark is operational.
+Status: Skeleton - scaffolded pending human-reviewed measurement work.
 
 Author: Francisco Abner, YOSO-YAi LLC
 License: MIT
